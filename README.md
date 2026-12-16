@@ -6,6 +6,21 @@ Contrôleur 11 fils pilotes, ESP32 D1 mini + 2 × MCP23017, piloté par ESPHome.
 Dérivé de [Remora v2.0 r1](https://github.com/alexthomazo/remora), porté de KiCad vers
 [tscircuit](https://tscircuit.com) : la carte est décrite en code (`index.circuit.tsx`).
 
+Aperçu
+------
+
+| Vue 3D (avant droit) | Vue 3D (avant gauche) |
+|---|---|
+| ![Vue 3D avant droit](docs/3d/vue-top-right-corner.png) | ![Vue 3D avant gauche](docs/3d/vue-top-left-corner.png) |
+
+| Vue 3D de dessus | Circuit imprimé (routage, 2 faces) |
+|---|---|
+| ![Vue 3D de dessus](docs/3d/vue-top-down-ortho.png) | ![Circuit imprimé](docs/pcb.png) |
+
+Sur le routage, la bande hachurée sous les optos est la zone d'isolement 230 V / 5 V.
+Le modèle 3D complet (faces dessus et dessous) est dans [`docs/3d/remora_fp.glb`](docs/3d/remora_fp.glb).
+Schéma : [`docs/schematique.svg`](docs/schematique.svg).
+
 Changements par rapport à Remora v2.0
 -------------------------------------
 
@@ -14,6 +29,7 @@ Changements par rapport à Remora v2.0
   - Relais ECS (G5Q-1, MMBT2222, snubber RC, LED relais, bornier J1)
   - Ethernet (LAN8720A, RJ45, oscillateur 50 MHz et passifs)
   - Connecteur écran OLED
+  - Bouton SW1 (GPIO16)
 * Ajout
   - 4 sorties fil pilote : FP8, FP9, FP10, FP11 (11 au total)
   - Second MCP23017 (U32, adresse 0x21) pour FP9, FP10 et FP11
@@ -57,6 +73,7 @@ index.circuit.tsx    carte complète (placement, connexions, phases de routage)
 lib/FilPilote.tsx    une sortie fil pilote (2 optos, 2 résistances, 2 diodes)
 lib/parts.tsx        composants (ESP32, MCP23017, TLP267J, 1N4007, borniers…)
 footprints/          empreintes KiCad (.kicad_mod) importées, modèles 3D retirés
+models/              modèles 3D STEP (bibliothèque KiCad packages3D, CC-BY-SA 4.0 ; ESP32 issu de Remora v2.0)
 esphome/             configuration ESPHome (11 fils pilotes, 2 MCP)
 tools/               vérifications : netlist attendue, isolement secteur / basse tension
 docs/                exports : netlist, PCB, schéma, projet KiCad, Gerbers
@@ -70,6 +87,7 @@ npm install
 npm run build     # génère + route la carte (~60 s), sortie dans dist/
 npm run export    # met à jour docs/ (netlist, images, KiCad, Gerbers)
 npm run check     # vérifie la netlist et l'isolement 230 V (échec si < 5 mm)
+npm run 3d        # vues 3D (docs/3d/*.png) et modèle 3D docs/3d/remora_fp.glb
 npm run dev       # aperçu interactif dans le navigateur
 ```
 

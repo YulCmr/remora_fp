@@ -3,3 +3,4 @@ dist/
 .tscircuit/
 esphome/secrets.yaml
 esphome/.esphome/
+__snapshots__/

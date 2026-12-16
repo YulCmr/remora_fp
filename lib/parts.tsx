@@ -4,6 +4,18 @@ import soic28wFp from "../footprints/SOIC-28W_7.5x17.9mm_P1.27mm.kicad_mod"
 import tb2Fp from "../footprints/TerminalBlock_Phoenix_PT-1,5-2-5.0-H_1x02_P5.00mm_Horizontal.kicad_mod"
 import tb12Fp from "../footprints/TerminalBlock_Phoenix_PT-1,5-12-5.0-H_1x12_P5.00mm_Horizontal.kicad_mod"
 import celecFp from "../footprints/C_Elec_6.3x5.4.kicad_mod"
+// Modèles 3D STEP (bibliothèque KiCad packages3D ; ESP32 : dossier 3d/ de Remora v2.0)
+import espStep from "../models/ESP32-D1-MINI.step"
+import tb2Step from "../models/TerminalBlock_Phoenix_PT-1,5-2-5.0-H_1x02_P5.00mm_Horizontal.step"
+import tb12Step from "../models/TerminalBlock_Phoenix_PT-1,5-12-5.0-H_1x12_P5.00mm_Horizontal.step"
+import celecStep from "../models/C_Elec_6.3x5.4.step"
+
+/** Modèle STEP positionné par son origine (= origine de l'empreinte KiCad). */
+const step = (url: string, extra: Record<string, unknown> = {}) => ({
+  stepUrl: url,
+  modelOriginPosition: { x: 0, y: 0, z: 0 },
+  ...extra,
+})
 
 type Place = {
   name: string
@@ -22,6 +34,7 @@ export const EspD1Mini = (p: Place) => (
   <chip
     {...p}
     footprint={espFp}
+    cadModel={step(espStep, { rotationOffset: { x: 0, y: 0, z: -90 }, positionOffset: { x: 14.2, y: 12, z: 0 } })}
     manufacturerPartNumber="ESP32-D1-MINI"
     pinLabels={{
       pin1: "GND1", pin2: "IO27", pin3: "IO25", pin4: "IO32", pin5: "IO12",
@@ -50,6 +63,7 @@ export const Mcp23017 = (p: Place & { noConnect?: string[] }) => (
   <chip
     {...p}
     footprint={soic28wFp}
+    cadModel="soic28_w10.5mm_p1.27mm"
     manufacturerPartNumber="MCP23017-E/SO"
     pinLabels={{
       pin1: "GPB0", pin2: "GPB1", pin3: "GPB2", pin4: "GPB3", pin5: "GPB4",
@@ -81,6 +95,7 @@ export const Tlp267j = (p: Place) => (
   <chip
     {...p}
     footprint={mfsop6Fp}
+    cadModel="soic4_p2.54mm_w7mm"
     manufacturerPartNumber="TLP267J"
     pinLabels={{ pin1: "LED_A", pin3: "LED_K", pin4: "T1", pin6: "T2" }}
     schPinArrangement={{
@@ -95,6 +110,7 @@ export const Diode1N4007 = (p: Place) => (
   <diode
     {...p}
     manufacturerPartNumber="1N4007W"
+    cadModel="sod123fl"
     footprint={
       <footprint>
         <smtpad portHints={["cathode"]} pcbX={-1.6} pcbY={0} width={1.2} height={1.2} shape="rect" />
@@ -114,11 +130,12 @@ export const Terminal = (p: Place & { pins: 2 | 12; pinLabels: Record<string, st
   <chip
     {...p}
     footprint={p.pins === 2 ? tb2Fp : tb12Fp}
+    cadModel={step(p.pins === 2 ? tb2Step : tb12Step)}
     manufacturerPartNumber={p.pins === 2 ? "PT 1,5/2-5,0-H" : "PT 1,5/12-5,0-H"}
     pinLabels={p.pinLabels}
   />
 )
 
 export const ElecCap47u = (p: Place) => (
-  <capacitor {...p} capacitance="47uF" polarized maxVoltageRating="16V" footprint={celecFp} />
+  <capacitor {...p} capacitance="47uF" polarized maxVoltageRating="16V" footprint={celecFp} cadModel={step(celecStep)} />
 )

@@ -6,7 +6,8 @@
     "build": "tsci build index.circuit.tsx --disable-parts-engine",
     "check": "python3 tools/check_netlist.py docs/netlist.txt && python3 tools/check_isolation.py dist/index/circuit.json docs/netlist.txt",
     "export": "tsci export index.circuit.tsx -f readable-netlist -o docs/netlist.txt --disable-parts-engine && tsci export index.circuit.tsx -f pcb-png -o docs/pcb.png --disable-parts-engine && tsci export index.circuit.tsx -f schematic-svg -o docs/schematique.svg --disable-parts-engine && tsci export index.circuit.tsx -f kicad_zip -o docs/remora_fp_kicad.zip --disable-parts-engine && tsci export index.circuit.tsx -f gerbers -o docs/gerbers.zip --disable-parts-engine",
-    "dev": "tsci dev index.circuit.tsx"
+    "dev": "tsci dev index.circuit.tsx",
+    "3d": "for c in top-right-corner top-down-ortho top-left-corner; do tsci snapshot index.circuit.tsx --disable-parts-engine --pcb-only --camera-preset $c -u && cp __snapshots__/index.circuit-3d.snap.png docs/3d/vue-$c.png; done && tsci export index.circuit.tsx -f glb -o docs/3d/remora_fp.glb --disable-parts-engine"
   },
   "keywords": [],
   "author": "",
