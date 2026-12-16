@@ -137,5 +137,5 @@ export const Terminal = (p: Place & { pins: 2 | 12; pinLabels: Record<string, st
 )
 
 export const ElecCap47u = (p: Place) => (
-  <capacitor {...p} capacitance="47uF" polarized maxVoltageRating="16V" footprint={celecFp} cadModel={step(celecStep)} />
+  <capacitor {...p} capacitance="47uF" polarized maxVoltageRating="35V" footprint={celecFp} cadModel={step(celecStep)} />
 )

@@ -44,20 +44,24 @@ et géométrie des voies FP1..FP7 identiques à la v2.0.
 Nomenclature (BOM)
 ------------------
 
-| Repère | Qté | Composant | Valeur / référence | Boîtier |
-|---|---:|---|---|---|
-| U30 | 1 | Module ESP32 | Wemos ESP32 D1 mini | Module 2 × (2 × 10) broches |
-| U31, U32 | 2 | Extension d'E/S I2C | MCP23017-E/SO | SOIC-28 large (7,5 mm) |
-| U1 – U22 | 22 | Opto-triac (2 par voie) | Toshiba TLP267J | MFSOP6 (4 broches) |
-| D1 – D22 | 22 | Diode de redressement (2 par voie) | 1N4007W (1000 V, 1 A) | SOD-123FL |
-| R1 – R22 | 22 | Résistance LED opto (2 par voie) | 680 Ω | 0805 |
-| R31, R32 | 2 | Pull-up I2C (SCL, SDA) | 3,3 kΩ | 0805 |
-| C1, C3 | 2 | Découplage MCP23017 | 100 nF | 0805 |
-| C2 | 1 | Réservoir alimentation 5 V | 47 µF, 16 V, électrolytique | CMS 6,3 × 5,4 mm |
-| J1 | 1 | Bornier alimentation 5 V (GND, 5V) | Phoenix PT 1,5/2-5,0-H | 2 points, pas de 5 mm |
-| J3 | 1 | Bornier sorties (FP1..FP11, PHASE) | Phoenix PT 1,5/12-5,0-H ou 6 × PT 1,5/2-5,0-H | 12 points, pas de 5 mm |
+| Repère | Qté | Composant | Référence | Mouser | LCSC / autre | P.U. (v2.0) |
+|---|---:|---|---|---|---|---:|
+| U30 | 1 | Module ESP32 | Wemos ESP32 D1 mini | — | [AliExpress](https://fr.aliexpress.com/item/1005005972627549.html) | 5,0000 € |
+| U31, U32 | 2 | Extension d'E/S I2C | Microchip MCP23017-E/SO | [MCP23017-E/SO](https://www.mouser.fr/ProductDetail/Microchip-Technology/MCP23017-E-SO?qs=usxtMOJb1Rz8hft7vV7YMQ%3D%3D) | [C47023](https://www.lcsc.com/product-detail/I-O-Expanders_Microchip-Tech-MCP23017-E-SO_C47023.html) | 1,4386 € |
+| U1 – U22 | 22 | Opto-triac (2 par voie) | Toshiba TLP267J | [TLP267JE](https://www.mouser.fr/ProductDetail/Toshiba/TLP267JE?qs=vPP9GyyTAo3MM33pScxJbA%3D%3D) | [C393892](https://www.lcsc.com/product-detail/Optocouplers-Thyristor-Signal-Output_TOSHIBA-TLP267J-TPL-E-T_C393892.html) | 0,5218 € |
+| D1 – D22 | 22 | Diode 1 A 1000 V (2 par voie) | 1N4007, SOD-123FL | [onsemi NRVS1MFL](https://www.mouser.fr/ProductDetail/onsemi/NRVS1MFL?qs=%252B6g0mu59x7LVREuEHuiGKw%3D%3D) | [C727082](https://www.lcsc.com/product-detail/Diodes-General-Purpose_TWGMC-1N4007_C727082.html) | 0,0051 € |
+| R1 – R22 | 22 | Résistance LED opto (2 par voie) | 680 Ω 0805, YAGEO RC0805FR-07680RL | — | [C114549](https://www.lcsc.com/product-detail/Chip-Resistor-Surface-Mount_YAGEO-RC0805FR-07680RL_C114549.html) | 0,0019 € |
+| R31, R32 | 2 | Pull-up I2C | 3,3 kΩ 0805, YAGEO RC0805FR-073K3L | — | [C114531](https://www.lcsc.com/product-detail/Chip-Resistor-Surface-Mount_YAGEO-RC0805FR-073K3L_C114531.html) | 0,0024 € |
+| C1, C3 | 2 | Découplage MCP23017 | 100 nF 0805 X7R, YAGEO CC0805KRX7R9BB104 | [CC0805KRX7R9BB104](https://www.mouser.fr/ProductDetail/YAGEO/CC0805KRX7R9BB104?qs=vTakOoo5QyLx0lXWgVtRhQ%3D%3D) | [C49678](https://www.lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_YAGEO-CC0805KRX7R9BB104_C49678.html) | 0,0043 € |
+| C2 | 1 | Réservoir alimentation 5 V | 47 µF 35 V électrolytique CMS 6,3 × 5,4 mm | [KEMET EDK476M035A9GAA](https://www.mouser.fr/ProductDetail/KEMET/EDK476M035A9GAA?qs=Z46kSA%2FmtFgpOMpd%252BYN4FQ%3D%3D) | [C131122](https://www.lcsc.com/product-detail/Aluminum-Electrolytic-Capacitors-SMD_ROQANG-RVE1V470M0605_C131122.html) | 0,0326 € |
+| J1, J3 | 7 | Borniers à vis 2 points, pas de 5 mm, emboîtables : 1 pour J1 (alim.), 6 pour J3 (FP1..FP11 + PHASE) | MAX MX127-5.0-02P | — | [C5188440](https://www.lcsc.com/product-detail/Screw-terminal_MAX-MX127-5-0-02P-GN01-Cu-Y-A_C5188440.html) | 0,0838 € |
 
-76 composants au total. Chaque voie fil pilote compte 2 optos, 2 diodes et 2 résistances.
+76 composants (dont 7 blocs de bornier), environ **20,14 €** hors circuit imprimé, aux prix
+unitaires relevés pour la v2.0 (`docs/bom.ods` du dépôt Remora), à actualiser.
+
+Les références sont celles de la BOM Remora v2.0. Une seule différence : la v2.0 indique 4,7 kΩ
+pour les pull-ups I2C alors que son schéma utilise 3,3 kΩ. On garde 3,3 kΩ, comme le schéma
+(référence prise sur une autre résistance 3,3 kΩ de la même BOM).
 
 Affectation des broches
 -----------------------
