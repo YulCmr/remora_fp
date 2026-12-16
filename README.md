@@ -41,6 +41,24 @@ Changements par rapport à Remora v2.0
 Format (66 × 86 mm), position de l'ESP, du MCP U31, du bornier d'alimentation
 et géométrie des voies FP1..FP7 identiques à la v2.0.
 
+Nomenclature (BOM)
+------------------
+
+| Repère | Qté | Composant | Valeur / référence | Boîtier |
+|---|---:|---|---|---|
+| U30 | 1 | Module ESP32 | Wemos ESP32 D1 mini | Module 2 × (2 × 10) broches |
+| U31, U32 | 2 | Extension d'E/S I2C | MCP23017-E/SO | SOIC-28 large (7,5 mm) |
+| U1 – U22 | 22 | Opto-triac (2 par voie) | Toshiba TLP267J | MFSOP6 (4 broches) |
+| D1 – D22 | 22 | Diode de redressement (2 par voie) | 1N4007W (1000 V, 1 A) | SOD-123FL |
+| R1 – R22 | 22 | Résistance LED opto (2 par voie) | 680 Ω | 0805 |
+| R31, R32 | 2 | Pull-up I2C (SCL, SDA) | 3,3 kΩ | 0805 |
+| C1, C3 | 2 | Découplage MCP23017 | 100 nF | 0805 |
+| C2 | 1 | Réservoir alimentation 5 V | 47 µF, 16 V, électrolytique | CMS 6,3 × 5,4 mm |
+| J1 | 1 | Bornier alimentation 5 V (GND, 5V) | Phoenix PT 1,5/2-5,0-H | 2 points, pas de 5 mm |
+| J3 | 1 | Bornier sorties (FP1..FP11, PHASE) | Phoenix PT 1,5/12-5,0-H ou 6 × PT 1,5/2-5,0-H | 12 points, pas de 5 mm |
+
+76 composants au total. Chaque voie fil pilote compte 2 optos, 2 diodes et 2 résistances.
+
 Affectation des broches
 -----------------------
 
