@@ -1,0 +1,991 @@
+COMPONENTS:
+ - J1: PT 1,5/2-5,0-H
+ - C2: 47uF capacitor
+ - U30: ESP32-D1-MINI
+ - R31: 3.3kΩ res0805 resistor
+ - R32: 3.3kΩ res0805 resistor
+ - U31: MCP23017-E/SO
+ - U32: MCP23017-E/SO
+ - C1: 100nF cap0805_nonpolarized capacitor
+ - C3: 100nF cap0805_nonpolarized capacitor
+ - U1: TLP267J
+ - R1: 680Ω res0805 resistor
+ - D1: D1, source_component
+ - U2: TLP267J
+ - R2: 680Ω res0805 resistor
+ - D2: D2, source_component
+ - U3: TLP267J
+ - R3: 680Ω res0805 resistor
+ - D3: D3, source_component
+ - U4: TLP267J
+ - R4: 680Ω res0805 resistor
+ - D4: D4, source_component
+ - U5: TLP267J
+ - R5: 680Ω res0805 resistor
+ - D5: D5, source_component
+ - U6: TLP267J
+ - R6: 680Ω res0805 resistor
+ - D6: D6, source_component
+ - U7: TLP267J
+ - R7: 680Ω res0805 resistor
+ - D7: D7, source_component
+ - U8: TLP267J
+ - R8: 680Ω res0805 resistor
+ - D8: D8, source_component
+ - U9: TLP267J
+ - R9: 680Ω res0805 resistor
+ - D9: D9, source_component
+ - U10: TLP267J
+ - R10: 680Ω res0805 resistor
+ - D10: D10, source_component
+ - U11: TLP267J
+ - R11: 680Ω res0805 resistor
+ - D11: D11, source_component
+ - U12: TLP267J
+ - R12: 680Ω res0805 resistor
+ - D12: D12, source_component
+ - U13: TLP267J
+ - R13: 680Ω res0805 resistor
+ - D13: D13, source_component
+ - U14: TLP267J
+ - R14: 680Ω res0805 resistor
+ - D14: D14, source_component
+ - U15: TLP267J
+ - R15: 680Ω res0805 resistor
+ - D15: D15, source_component
+ - U16: TLP267J
+ - R16: 680Ω res0805 resistor
+ - D16: D16, source_component
+ - U17: TLP267J
+ - R17: 680Ω res0805 resistor
+ - D17: D17, source_component
+ - U18: TLP267J
+ - R18: 680Ω res0805 resistor
+ - D18: D18, source_component
+ - U19: TLP267J
+ - R19: 680Ω res0805 resistor
+ - D19: D19, source_component
+ - U20: TLP267J
+ - R20: 680Ω res0805 resistor
+ - D20: D20, source_component
+ - U21: TLP267J
+ - R21: 680Ω res0805 resistor
+ - D21: D21, source_component
+ - U22: TLP267J
+ - R22: 680Ω res0805 resistor
+ - D22: D22, source_component
+ - J3: PT 1,5/12-5,0-H
+
+NET: I2C_SCL
+  - U32 SCK
+  - U31 SCK
+  - R31 pin1
+  - U30 IO4
+
+NET: I2C_SDA
+  - U32 SDA
+  - U31 SDA
+  - R32 pin1
+  - U30 IO32
+
+NET: V3V3
+  - C3 pin1 (+)
+  - C1 pin1 (+)
+  - U32 A0
+  - U32 RESET
+  - U32 VDD
+  - U31 RESET
+  - U31 VDD
+  - R32 pin2
+  - R31 pin2
+  - U30 V3V3
+
+NET: GND
+  - C3 pin2 (-)
+  - C1 pin2 (-)
+  - U31 A0
+  - U32 A2
+  - U32 A1
+  - U32 VSS
+  - U31 A2
+  - U31 A1
+  - U31 VSS
+  - U30 GND3
+  - U30 GND2
+  - U30 GND1
+  - C2 pin2 (-)
+  - J1 GND
+
+NET: U1_LED_K
+  - U1 LED_K
+  - R1 pin1
+
+NET: U2_LED_K
+  - U2 LED_K
+  - R2 pin1
+
+NET: FP1A
+  - U31 GPB0
+  - R1 pin2
+
+NET: FP1B
+  - U31 GPA7
+  - R2 pin2
+
+NET: U1_T1
+  - U1 T1
+  - D1 pin1 (-)
+
+NET: U2_T1
+  - U2 T1
+  - D2 pin2 (+)
+
+NET: U3_LED_K
+  - U3 LED_K
+  - R3 pin1
+
+NET: U4_LED_K
+  - U4 LED_K
+  - R4 pin1
+
+NET: FP2A
+  - U31 GPB1
+  - R3 pin2
+
+NET: FP2B
+  - U31 GPA6
+  - R4 pin2
+
+NET: U3_T1
+  - U3 T1
+  - D3 pin1 (-)
+
+NET: U4_T1
+  - U4 T1
+  - D4 pin2 (+)
+
+NET: U5_LED_K
+  - U5 LED_K
+  - R5 pin1
+
+NET: U6_LED_K
+  - U6 LED_K
+  - R6 pin1
+
+NET: FP3A
+  - U31 GPB2
+  - R5 pin2
+
+NET: FP3B
+  - U31 GPA5
+  - R6 pin2
+
+NET: U5_T1
+  - U5 T1
+  - D5 pin1 (-)
+
+NET: U6_T1
+  - U6 T1
+  - D6 pin2 (+)
+
+NET: U7_LED_K
+  - U7 LED_K
+  - R7 pin1
+
+NET: U8_LED_K
+  - U8 LED_K
+  - R8 pin1
+
+NET: FP4A
+  - U31 GPB3
+  - R7 pin2
+
+NET: FP4B
+  - U31 GPA4
+  - R8 pin2
+
+NET: U7_T1
+  - U7 T1
+  - D7 pin1 (-)
+
+NET: U8_T1
+  - U8 T1
+  - D8 pin2 (+)
+
+NET: U9_LED_K
+  - U9 LED_K
+  - R9 pin1
+
+NET: U10_LED_K
+  - U10 LED_K
+  - R10 pin1
+
+NET: FP5A
+  - U31 GPB4
+  - R9 pin2
+
+NET: FP5B
+  - U31 GPA3
+  - R10 pin2
+
+NET: U9_T1
+  - U9 T1
+  - D9 pin1 (-)
+
+NET: U10_T1
+  - U10 T1
+  - D10 pin2 (+)
+
+NET: U11_LED_K
+  - U11 LED_K
+  - R11 pin1
+
+NET: U12_LED_K
+  - U12 LED_K
+  - R12 pin1
+
+NET: FP6A
+  - U31 GPB5
+  - R11 pin2
+
+NET: FP6B
+  - U31 GPA2
+  - R12 pin2
+
+NET: U11_T1
+  - U11 T1
+  - D11 pin1 (-)
+
+NET: U12_T1
+  - U12 T1
+  - D12 pin2 (+)
+
+NET: U13_LED_K
+  - U13 LED_K
+  - R13 pin1
+
+NET: U14_LED_K
+  - U14 LED_K
+  - R14 pin1
+
+NET: FP7A
+  - U31 GPB6
+  - R13 pin2
+
+NET: FP7B
+  - U31 GPA1
+  - R14 pin2
+
+NET: U13_T1
+  - U13 T1
+  - D13 pin1 (-)
+
+NET: U14_T1
+  - U14 T1
+  - D14 pin2 (+)
+
+NET: U15_LED_K
+  - U15 LED_K
+  - R15 pin1
+
+NET: U16_LED_K
+  - U16 LED_K
+  - R16 pin1
+
+NET: FP8A
+  - U31 GPB7
+  - R15 pin2
+
+NET: FP8B
+  - U31 GPA0
+  - R16 pin2
+
+NET: U15_T1
+  - U15 T1
+  - D15 pin1 (-)
+
+NET: U16_T1
+  - U16 T1
+  - D16 pin2 (+)
+
+NET: U17_LED_K
+  - U17 LED_K
+  - R17 pin1
+
+NET: U18_LED_K
+  - U18 LED_K
+  - R18 pin1
+
+NET: FP9A
+  - U32 GPB0
+  - R17 pin2
+
+NET: FP9B
+  - U32 GPA7
+  - R18 pin2
+
+NET: U17_T1
+  - U17 T1
+  - D17 pin1 (-)
+
+NET: U18_T1
+  - U18 T1
+  - D18 pin2 (+)
+
+NET: U19_LED_K
+  - U19 LED_K
+  - R19 pin1
+
+NET: U20_LED_K
+  - U20 LED_K
+  - R20 pin1
+
+NET: FP10A
+  - U32 GPB1
+  - R19 pin2
+
+NET: FP10B
+  - U32 GPA6
+  - R20 pin2
+
+NET: U19_T1
+  - U19 T1
+  - D19 pin1 (-)
+
+NET: U20_T1
+  - U20 T1
+  - D20 pin2 (+)
+
+NET: V5
+  - U22 LED_A
+  - U21 LED_A
+  - U20 LED_A
+  - U19 LED_A
+  - U18 LED_A
+  - U17 LED_A
+  - U16 LED_A
+  - U15 LED_A
+  - U14 LED_A
+  - U13 LED_A
+  - U12 LED_A
+  - U11 LED_A
+  - U10 LED_A
+  - U9 LED_A
+  - U8 LED_A
+  - U7 LED_A
+  - U6 LED_A
+  - U5 LED_A
+  - U4 LED_A
+  - U3 LED_A
+  - U2 LED_A
+  - U1 LED_A
+  - U30 VCC
+  - C2 pin1 (+)
+  - J1 V5
+
+NET: U21_LED_K
+  - U21 LED_K
+  - R21 pin1
+
+NET: U22_LED_K
+  - U22 LED_K
+  - R22 pin1
+
+NET: FP11A
+  - U32 GPB2
+  - R21 pin2
+
+NET: FP11B
+  - U32 GPA5
+  - R22 pin2
+
+NET: U21_T1
+  - U21 T1
+  - D21 pin1 (-)
+
+NET: U22_T1
+  - U22 T1
+  - D22 pin2 (+)
+
+NET: FP1
+  - J3 FP1
+  - D2 pin1 (-)
+  - D1 pin2 (+)
+
+NET: FP2
+  - J3 FP2
+  - D4 pin1 (-)
+  - D3 pin2 (+)
+
+NET: FP3
+  - J3 FP3
+  - D6 pin1 (-)
+  - D5 pin2 (+)
+
+NET: FP4
+  - J3 FP4
+  - D8 pin1 (-)
+  - D7 pin2 (+)
+
+NET: FP5
+  - J3 FP5
+  - D10 pin1 (-)
+  - D9 pin2 (+)
+
+NET: FP6
+  - J3 FP6
+  - D12 pin1 (-)
+  - D11 pin2 (+)
+
+NET: FP7
+  - J3 FP7
+  - D14 pin1 (-)
+  - D13 pin2 (+)
+
+NET: FP8
+  - J3 FP8
+  - D16 pin1 (-)
+  - D15 pin2 (+)
+
+NET: FP9
+  - J3 FP9
+  - D18 pin1 (-)
+  - D17 pin2 (+)
+
+NET: FP10
+  - J3 FP10
+  - D20 pin1 (-)
+  - D19 pin2 (+)
+
+NET: FP11
+  - J3 FP11
+  - D22 pin1 (-)
+  - D21 pin2 (+)
+
+NET: PHASE
+  - J3 PHASE
+  - U22 T2
+  - U21 T2
+  - U20 T2
+  - U19 T2
+  - U18 T2
+  - U17 T2
+  - U16 T2
+  - U15 T2
+  - U14 T2
+  - U13 T2
+  - U12 T2
+  - U11 T2
+  - U10 T2
+  - U9 T2
+  - U8 T2
+  - U7 T2
+  - U6 T2
+  - U5 T2
+  - U4 T2
+  - U3 T2
+  - U2 T2
+  - U1 T2
+
+
+EMPTY NET PINS:
+  - U30 IO27
+  - U30 IO25
+  - U30 IO12
+  - U30 IO0
+  - U30 IO2
+  - U30 SD1
+  - U30 CLK
+  - U30 TXD0
+  - U30 RXD0
+  - U30 IO22
+  - U30 IO21
+  - U30 IO17
+  - U30 IO16
+  - U30 IO15
+  - U30 SD0
+  - U30 EN
+  - U30 SVP
+  - U30 IO26
+  - U30 IO18
+  - U30 IO19
+  - U30 IO23
+  - U30 IO5
+  - U30 IO13
+  - U30 SD3
+  - U30 NC1
+  - U30 SVN
+  - U30 IO35
+  - U30 IO33
+  - U30 IO34
+  - U30 IO14
+  - U30 NC2
+  - U30 SD2
+  - U30 CMD
+  - U31 NC1
+  - U31 NC2
+  - U31 INTB
+  - U31 INTA
+  - U32 GPB3
+  - U32 GPB4
+  - U32 GPB5
+  - U32 GPB6
+  - U32 GPB7
+  - U32 NC1
+  - U32 NC2
+  - U32 INTB
+  - U32 INTA
+  - U32 GPA0
+  - U32 GPA1
+  - U32 GPA2
+  - U32 GPA3
+  - U32 GPA4
+
+COMPONENT_PINS:
+J1 (PT 1,5/2-5,0-H)
+- pin1(GND): NETS(GND)
+- pin2(V5): NETS(V5)
+
+C2 (47uF undefined)
+- pin1(pos, anode): NETS(V5)
+- pin2(neg, cathode): NETS(GND)
+
+U30 (ESP32-D1-MINI)
+- pin1(GND1): NETS(GND)
+- pin2(IO27): NETS(U30_IO27)
+- pin3(IO25): NETS(U30_IO25)
+- pin4(IO32): NETS(I2C_SDA)
+- pin5(IO12): NETS(U30_IO12)
+- pin6(IO4): NETS(I2C_SCL)
+- pin7(IO0): NETS(U30_IO0)
+- pin8(IO2): NETS(U30_IO2)
+- pin9(SD1): NETS(U30_SD1)
+- pin10(CLK): NETS(U30_CLK)
+- pin11(TXD0): NETS(U30_TXD0)
+- pin12(RXD0): NETS(U30_RXD0)
+- pin13(IO22): NETS(U30_IO22)
+- pin14(IO21): NETS(U30_IO21)
+- pin15(IO17): NETS(U30_IO17)
+- pin16(IO16): NETS(U30_IO16)
+- pin17(GND2): NETS(GND)
+- pin18(VCC): NETS(V5)
+- pin19(IO15): NETS(U30_IO15)
+- pin20(SD0): NETS(U30_SD0)
+- pin21(EN): NETS(U30_EN)
+- pin22(SVP): NETS(U30_SVP)
+- pin23(IO26): NETS(U30_IO26)
+- pin24(IO18): NETS(U30_IO18)
+- pin25(IO19): NETS(U30_IO19)
+- pin26(IO23): NETS(U30_IO23)
+- pin27(IO5): NETS(U30_IO5)
+- pin28(V3V3): NETS(V3V3)
+- pin29(IO13): NETS(U30_IO13)
+- pin30(SD3): NETS(U30_SD3)
+- pin31(GND3): NETS(GND)
+- pin32(NC1): NETS(U30_NC1)
+- pin33(SVN): NETS(U30_SVN)
+- pin34(IO35): NETS(U30_IO35)
+- pin35(IO33): NETS(U30_IO33)
+- pin36(IO34): NETS(U30_IO34)
+- pin37(IO14): NETS(U30_IO14)
+- pin38(NC2): NETS(U30_NC2)
+- pin39(SD2): NETS(U30_SD2)
+- pin40(CMD): NETS(U30_CMD)
+
+R31 (3.3kΩ res0805)
+- pin1(anode, pos, left): NETS(I2C_SCL)
+- pin2(cathode, neg, right): NETS(V3V3)
+
+R32 (3.3kΩ res0805)
+- pin1(anode, pos, left): NETS(I2C_SDA)
+- pin2(cathode, neg, right): NETS(V3V3)
+
+U31 (MCP23017-E/SO)
+- pin1(GPB0): NETS(FP1A)
+- pin2(GPB1): NETS(FP2A)
+- pin3(GPB2): NETS(FP3A)
+- pin4(GPB3): NETS(FP4A)
+- pin5(GPB4): NETS(FP5A)
+- pin6(GPB5): NETS(FP6A)
+- pin7(GPB6): NETS(FP7A)
+- pin8(GPB7): NETS(FP8A)
+- pin9(VDD): NETS(V3V3)
+- pin10(VSS): NETS(GND)
+- pin11(NC1): NETS(U31_NC1)
+- pin12(SCK): NETS(I2C_SCL)
+- pin13(SDA): NETS(I2C_SDA)
+- pin14(NC2): NETS(U31_NC2)
+- pin15(A0): NETS(GND)
+- pin16(A1): NETS(GND)
+- pin17(A2): NETS(GND)
+- pin18(RESET): NETS(V3V3)
+- pin19(INTB): NETS(U31_INTB)
+- pin20(INTA): NETS(U31_INTA)
+- pin21(GPA0): NETS(FP8B)
+- pin22(GPA1): NETS(FP7B)
+- pin23(GPA2): NETS(FP6B)
+- pin24(GPA3): NETS(FP5B)
+- pin25(GPA4): NETS(FP4B)
+- pin26(GPA5): NETS(FP3B)
+- pin27(GPA6): NETS(FP2B)
+- pin28(GPA7): NETS(FP1B)
+
+U32 (MCP23017-E/SO)
+- pin1(GPB0): NETS(FP9A)
+- pin2(GPB1): NETS(FP10A)
+- pin3(GPB2): NETS(FP11A)
+- pin4(GPB3): NETS(U32_GPB3)
+- pin5(GPB4): NETS(U32_GPB4)
+- pin6(GPB5): NETS(U32_GPB5)
+- pin7(GPB6): NETS(U32_GPB6)
+- pin8(GPB7): NETS(U32_GPB7)
+- pin9(VDD): NETS(V3V3)
+- pin10(VSS): NETS(GND)
+- pin11(NC1): NETS(U32_NC1)
+- pin12(SCK): NETS(I2C_SCL)
+- pin13(SDA): NETS(I2C_SDA)
+- pin14(NC2): NETS(U32_NC2)
+- pin15(A0): NETS(V3V3)
+- pin16(A1): NETS(GND)
+- pin17(A2): NETS(GND)
+- pin18(RESET): NETS(V3V3)
+- pin19(INTB): NETS(U32_INTB)
+- pin20(INTA): NETS(U32_INTA)
+- pin21(GPA0): NETS(U32_GPA0)
+- pin22(GPA1): NETS(U32_GPA1)
+- pin23(GPA2): NETS(U32_GPA2)
+- pin24(GPA3): NETS(U32_GPA3)
+- pin25(GPA4): NETS(U32_GPA4)
+- pin26(GPA5): NETS(FP11B)
+- pin27(GPA6): NETS(FP10B)
+- pin28(GPA7): NETS(FP9B)
+
+C1 (100nF cap0805_nonpolarized)
+- pin1(anode, pos, left): NETS(V3V3)
+- pin2(cathode, neg, right): NETS(GND)
+
+C3 (100nF cap0805_nonpolarized)
+- pin1(anode, pos, left): NETS(V3V3)
+- pin2(cathode, neg, right): NETS(GND)
+
+U1 (TLP267J)
+- pin1(LED_A): NETS(V5)
+- pin3(LED_K): NETS(U1_LED_K)
+- pin4(T1): NETS(U1_T1)
+- pin6(T2): NETS(PHASE)
+
+R1 (680Ω res0805)
+- pin1(anode, pos, left): NETS(U1_LED_K)
+- pin2(cathode, neg, right): NETS(FP1A)
+
+D1 (1N4007W)
+- pin1(cathode): NETS(U1_T1)
+- pin2(anode): NETS(FP1)
+
+U2 (TLP267J)
+- pin1(LED_A): NETS(V5)
+- pin3(LED_K): NETS(U2_LED_K)
+- pin4(T1): NETS(U2_T1)
+- pin6(T2): NETS(PHASE)
+
+R2 (680Ω res0805)
+- pin1(anode, pos, left): NETS(U2_LED_K)
+- pin2(cathode, neg, right): NETS(FP1B)
+
+D2 (1N4007W)
+- pin1(cathode): NETS(FP1)
+- pin2(anode): NETS(U2_T1)
+
+U3 (TLP267J)
+- pin1(LED_A): NETS(V5)
+- pin3(LED_K): NETS(U3_LED_K)
+- pin4(T1): NETS(U3_T1)
+- pin6(T2): NETS(PHASE)
+
+R3 (680Ω res0805)
+- pin1(anode, pos, left): NETS(U3_LED_K)
+- pin2(cathode, neg, right): NETS(FP2A)
+
+D3 (1N4007W)
+- pin1(cathode): NETS(U3_T1)
+- pin2(anode): NETS(FP2)
+
+U4 (TLP267J)
+- pin1(LED_A): NETS(V5)
+- pin3(LED_K): NETS(U4_LED_K)
+- pin4(T1): NETS(U4_T1)
+- pin6(T2): NETS(PHASE)
+
+R4 (680Ω res0805)
+- pin1(anode, pos, left): NETS(U4_LED_K)
+- pin2(cathode, neg, right): NETS(FP2B)
+
+D4 (1N4007W)
+- pin1(cathode): NETS(FP2)
+- pin2(anode): NETS(U4_T1)
+
+U5 (TLP267J)
+- pin1(LED_A): NETS(V5)
+- pin3(LED_K): NETS(U5_LED_K)
+- pin4(T1): NETS(U5_T1)
+- pin6(T2): NETS(PHASE)
+
+R5 (680Ω res0805)
+- pin1(anode, pos, left): NETS(U5_LED_K)
+- pin2(cathode, neg, right): NETS(FP3A)
+
+D5 (1N4007W)
+- pin1(cathode): NETS(U5_T1)
+- pin2(anode): NETS(FP3)
+
+U6 (TLP267J)
+- pin1(LED_A): NETS(V5)
+- pin3(LED_K): NETS(U6_LED_K)
+- pin4(T1): NETS(U6_T1)
+- pin6(T2): NETS(PHASE)
+
+R6 (680Ω res0805)
+- pin1(anode, pos, left): NETS(U6_LED_K)
+- pin2(cathode, neg, right): NETS(FP3B)
+
+D6 (1N4007W)
+- pin1(cathode): NETS(FP3)
+- pin2(anode): NETS(U6_T1)
+
+U7 (TLP267J)
+- pin1(LED_A): NETS(V5)
+- pin3(LED_K): NETS(U7_LED_K)
+- pin4(T1): NETS(U7_T1)
+- pin6(T2): NETS(PHASE)
+
+R7 (680Ω res0805)
+- pin1(anode, pos, left): NETS(U7_LED_K)
+- pin2(cathode, neg, right): NETS(FP4A)
+
+D7 (1N4007W)
+- pin1(cathode): NETS(U7_T1)
+- pin2(anode): NETS(FP4)
+
+U8 (TLP267J)
+- pin1(LED_A): NETS(V5)
+- pin3(LED_K): NETS(U8_LED_K)
+- pin4(T1): NETS(U8_T1)
+- pin6(T2): NETS(PHASE)
+
+R8 (680Ω res0805)
+- pin1(anode, pos, left): NETS(U8_LED_K)
+- pin2(cathode, neg, right): NETS(FP4B)
+
+D8 (1N4007W)
+- pin1(cathode): NETS(FP4)
+- pin2(anode): NETS(U8_T1)
+
+U9 (TLP267J)
+- pin1(LED_A): NETS(V5)
+- pin3(LED_K): NETS(U9_LED_K)
+- pin4(T1): NETS(U9_T1)
+- pin6(T2): NETS(PHASE)
+
+R9 (680Ω res0805)
+- pin1(anode, pos, left): NETS(U9_LED_K)
+- pin2(cathode, neg, right): NETS(FP5A)
+
+D9 (1N4007W)
+- pin1(cathode): NETS(U9_T1)
+- pin2(anode): NETS(FP5)
+
+U10 (TLP267J)
+- pin1(LED_A): NETS(V5)
+- pin3(LED_K): NETS(U10_LED_K)
+- pin4(T1): NETS(U10_T1)
+- pin6(T2): NETS(PHASE)
+
+R10 (680Ω res0805)
+- pin1(anode, pos, left): NETS(U10_LED_K)
+- pin2(cathode, neg, right): NETS(FP5B)
+
+D10 (1N4007W)
+- pin1(cathode): NETS(FP5)
+- pin2(anode): NETS(U10_T1)
+
+U11 (TLP267J)
+- pin1(LED_A): NETS(V5)
+- pin3(LED_K): NETS(U11_LED_K)
+- pin4(T1): NETS(U11_T1)
+- pin6(T2): NETS(PHASE)
+
+R11 (680Ω res0805)
+- pin1(anode, pos, left): NETS(U11_LED_K)
+- pin2(cathode, neg, right): NETS(FP6A)
+
+D11 (1N4007W)
+- pin1(cathode): NETS(U11_T1)
+- pin2(anode): NETS(FP6)
+
+U12 (TLP267J)
+- pin1(LED_A): NETS(V5)
+- pin3(LED_K): NETS(U12_LED_K)
+- pin4(T1): NETS(U12_T1)
+- pin6(T2): NETS(PHASE)
+
+R12 (680Ω res0805)
+- pin1(anode, pos, left): NETS(U12_LED_K)
+- pin2(cathode, neg, right): NETS(FP6B)
+
+D12 (1N4007W)
+- pin1(cathode): NETS(FP6)
+- pin2(anode): NETS(U12_T1)
+
+U13 (TLP267J)
+- pin1(LED_A): NETS(V5)
+- pin3(LED_K): NETS(U13_LED_K)
+- pin4(T1): NETS(U13_T1)
+- pin6(T2): NETS(PHASE)
+
+R13 (680Ω res0805)
+- pin1(anode, pos, left): NETS(U13_LED_K)
+- pin2(cathode, neg, right): NETS(FP7A)
+
+D13 (1N4007W)
+- pin1(cathode): NETS(U13_T1)
+- pin2(anode): NETS(FP7)
+
+U14 (TLP267J)
+- pin1(LED_A): NETS(V5)
+- pin3(LED_K): NETS(U14_LED_K)
+- pin4(T1): NETS(U14_T1)
+- pin6(T2): NETS(PHASE)
+
+R14 (680Ω res0805)
+- pin1(anode, pos, left): NETS(U14_LED_K)
+- pin2(cathode, neg, right): NETS(FP7B)
+
+D14 (1N4007W)
+- pin1(cathode): NETS(FP7)
+- pin2(anode): NETS(U14_T1)
+
+U15 (TLP267J)
+- pin1(LED_A): NETS(V5)
+- pin3(LED_K): NETS(U15_LED_K)
+- pin4(T1): NETS(U15_T1)
+- pin6(T2): NETS(PHASE)
+
+R15 (680Ω res0805)
+- pin1(anode, pos, left): NETS(U15_LED_K)
+- pin2(cathode, neg, right): NETS(FP8A)
+
+D15 (1N4007W)
+- pin1(cathode): NETS(U15_T1)
+- pin2(anode): NETS(FP8)
+
+U16 (TLP267J)
+- pin1(LED_A): NETS(V5)
+- pin3(LED_K): NETS(U16_LED_K)
+- pin4(T1): NETS(U16_T1)
+- pin6(T2): NETS(PHASE)
+
+R16 (680Ω res0805)
+- pin1(anode, pos, left): NETS(U16_LED_K)
+- pin2(cathode, neg, right): NETS(FP8B)
+
+D16 (1N4007W)
+- pin1(cathode): NETS(FP8)
+- pin2(anode): NETS(U16_T1)
+
+U17 (TLP267J)
+- pin1(LED_A): NETS(V5)
+- pin3(LED_K): NETS(U17_LED_K)
+- pin4(T1): NETS(U17_T1)
+- pin6(T2): NETS(PHASE)
+
+R17 (680Ω res0805)
+- pin1(anode, pos, left): NETS(U17_LED_K)
+- pin2(cathode, neg, right): NETS(FP9A)
+
+D17 (1N4007W)
+- pin1(cathode): NETS(U17_T1)
+- pin2(anode): NETS(FP9)
+
+U18 (TLP267J)
+- pin1(LED_A): NETS(V5)
+- pin3(LED_K): NETS(U18_LED_K)
+- pin4(T1): NETS(U18_T1)
+- pin6(T2): NETS(PHASE)
+
+R18 (680Ω res0805)
+- pin1(anode, pos, left): NETS(U18_LED_K)
+- pin2(cathode, neg, right): NETS(FP9B)
+
+D18 (1N4007W)
+- pin1(cathode): NETS(FP9)
+- pin2(anode): NETS(U18_T1)
+
+U19 (TLP267J)
+- pin1(LED_A): NETS(V5)
+- pin3(LED_K): NETS(U19_LED_K)
+- pin4(T1): NETS(U19_T1)
+- pin6(T2): NETS(PHASE)
+
+R19 (680Ω res0805)
+- pin1(anode, pos, left): NETS(U19_LED_K)
+- pin2(cathode, neg, right): NETS(FP10A)
+
+D19 (1N4007W)
+- pin1(cathode): NETS(U19_T1)
+- pin2(anode): NETS(FP10)
+
+U20 (TLP267J)
+- pin1(LED_A): NETS(V5)
+- pin3(LED_K): NETS(U20_LED_K)
+- pin4(T1): NETS(U20_T1)
+- pin6(T2): NETS(PHASE)
+
+R20 (680Ω res0805)
+- pin1(anode, pos, left): NETS(U20_LED_K)
+- pin2(cathode, neg, right): NETS(FP10B)
+
+D20 (1N4007W)
+- pin1(cathode): NETS(FP10)
+- pin2(anode): NETS(U20_T1)
+
+U21 (TLP267J)
+- pin1(LED_A): NETS(V5)
+- pin3(LED_K): NETS(U21_LED_K)
+- pin4(T1): NETS(U21_T1)
+- pin6(T2): NETS(PHASE)
+
+R21 (680Ω res0805)
+- pin1(anode, pos, left): NETS(U21_LED_K)
+- pin2(cathode, neg, right): NETS(FP11A)
+
+D21 (1N4007W)
+- pin1(cathode): NETS(U21_T1)
+- pin2(anode): NETS(FP11)
+
+U22 (TLP267J)
+- pin1(LED_A): NETS(V5)
+- pin3(LED_K): NETS(U22_LED_K)
+- pin4(T1): NETS(U22_T1)
+- pin6(T2): NETS(PHASE)
+
+R22 (680Ω res0805)
+- pin1(anode, pos, left): NETS(U22_LED_K)
+- pin2(cathode, neg, right): NETS(FP11B)
+
+D22 (1N4007W)
+- pin1(cathode): NETS(FP11)
+- pin2(anode): NETS(U22_T1)
+
+J3 (PT 1,5/12-5,0-H)
+- pin1(FP1): NETS(FP1)
+- pin2(FP2): NETS(FP2)
+- pin3(FP3): NETS(FP3)
+- pin4(FP4): NETS(FP4)
+- pin5(FP5): NETS(FP5)
+- pin6(FP6): NETS(FP6)
+- pin7(FP7): NETS(FP7)
+- pin8(FP8): NETS(FP8)
+- pin9(FP9): NETS(FP9)
+- pin10(FP10): NETS(FP10)
+- pin11(FP11): NETS(FP11)
+- pin12(PHASE): NETS(PHASE)

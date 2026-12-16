@@ -1,0 +1,5 @@
+node_modules/
+dist/
+.tscircuit/
+esphome/secrets.yaml
+esphome/.esphome/

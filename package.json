@@ -1,0 +1,20 @@
+{
+  "name": "remora_fp",
+  "version": "1.0.0",
+  "description": "Remora FP : contrôleur 10 fils pilotes ESP32 + 2 x MCP23017 (tscircuit)",
+  "scripts": {
+    "build": "tsci build index.circuit.tsx --disable-parts-engine",
+    "check": "python3 tools/check_netlist.py docs/netlist.txt && python3 tools/check_isolation.py dist/index/circuit.json docs/netlist.txt",
+    "export": "tsci export index.circuit.tsx -f readable-netlist -o docs/netlist.txt --disable-parts-engine && tsci export index.circuit.tsx -f pcb-png -o docs/pcb.png --disable-parts-engine && tsci export index.circuit.tsx -f schematic-svg -o docs/schematique.svg --disable-parts-engine && tsci export index.circuit.tsx -f kicad_zip -o docs/remora_fp_kicad.zip --disable-parts-engine && tsci export index.circuit.tsx -f gerbers -o docs/gerbers.zip --disable-parts-engine",
+    "dev": "tsci dev index.circuit.tsx"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@tscircuit/cli": "^0.1.2512",
+    "bun": "^1.4.5",
+    "tscircuit": "^0.0.3366"
+  }
+}
